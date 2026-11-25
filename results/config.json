@@ -1,0 +1,35 @@
+{
+  "seed": 17,
+  "hidden_size": 64,
+  "features": 15,
+  "max_steps": 6,
+  "parameters": 20492,
+  "epochs_limit": 50,
+  "patience": 8,
+  "batch_size": 512,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "objective": "Uniform-anchor SmoothL1 on local CV residual, beta=1m",
+  "selection": "Minimum dev mean ADE@3s over ALL labeled dev anchors, including CV fallbacks",
+  "short_history_fallback": "Fewer than 3 observations or observed span <0.9s -> CV",
+  "training_anchors": 126553,
+  "dev_labeled_anchors": 35621,
+  "train_scenes": 560,
+  "dev_scenes": 140,
+  "train_scenes_with_predictions": 559,
+  "dev_scenes_with_predictions": 138,
+  "torch_version": "2.1.0",
+  "device": "cuda:0",
+  "device_name": "NVIDIA RTX 5880 Ada Generation",
+  "source_sha256": {
+    "train_gru.py": "d1f3e40a8aed5b7847403ca640816125925fbd46ada74f20dcc8c95dad8428f8",
+    "gru_model.py": "f0ccc89fd206864cb1bb1c8c1c32421120e131e0d2b3decf54a78693a5e66bd0",
+    "build_gru_dataset.py": "848c6c2fafd4be38ca5d5d1d1d0a086c8d4e5b18becd10419323dfc837be3b1a"
+  },
+  "dataset_sha256": {
+    "train.npz": "0e7fbe7765d895ede86091e4d31e8cd195a8eb2a7d4466a138f6354c41fc6512",
+    "dev.npz": "b33e8ed4334ea7672c6ac07e98ae79fe6e806093c695a1108d97f9d1ee6e5f50",
+    "split.json": "4fd6ca96911337eadfd31e358d7d3adb36dea9d2fa7e005bdcc478765047d3eb",
+    "train_dataset.json": "5ae184deab2d1c292afa0e898843b9050ad3364694de7866f197fcca53dd2a86"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "best_epoch": 43,
+  "dev_ade_m": 0.5940270725630921,
+  "dev_cv_ade_m": 0.7783258238057863,
+  "epochs_run": 50,
+  "checkpoint_sha256": "26ca935c33ee03550b976e7395598896cd03717c7a648b180285eeb0fed0946f",
+  "parameters": 20492,
+  "model_frozen_before_val": true,
+  "val_used_for_selection": false
+}
