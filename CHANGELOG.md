@@ -1,5 +1,10 @@
 # Release preparation
 
+## 2026-11-27 — Road occupancy integration
+
+- Linked the continuous sensor-frame road / car occupancy replay that consumes this project's timestamp-aligned causal tracking and GRU caches.
+- Tracking algorithms, model weights and original benchmark results remain unchanged.
+
 - Selected the project entry points and their local source dependencies from the research tree.
 - Added Chinese README, source navigation, input requirements and test runners.
 - Replaced machine-specific examples with generic paths and kept upstream notices.

@@ -78,6 +78,12 @@ python trajectory_prediction/evaluate_gru.py \
 | `trajectory_prediction/gru_model.py` | 历史编码、坐标变换与残差网络 |
 | `trajectory_prediction/test_*.py` | 因果性、坐标一致性和轨迹边界检查 |
 
+## 与道路分割项目联动
+
+已将本项目按时间戳保存的雷达跟踪状态与 GRU 预测接入 [BEV 道路分割与动态占据回放](https://github.com/Chenzz-L/bev-road-segmentation#连续场景回放与动态占据)。演示包含 40 个连续真实关键帧、约 19.50 秒，自车行驶约 128.52 米；道路模型逐帧推理，车辆预测同步更新为未来占据，并从当前有地面证据的道路候选区中排除。
+
+该联动复用已有模型和因果预测缓存，没有新增跟踪或 GRU 训练。动态运动范围限于小汽车，属于离线感知展示，不包含自车路径规划。实现、复现输入及独立评估结果统一维护在[道路仓库说明](https://github.com/Chenzz-L/bev-road-segmentation/blob/codex/initial-release/docs/DYNAMIC_REPLAY.md)。
+
 ## 致谢
 
 基于 [MMDetection3D / BEVFusion](https://github.com/open-mmlab/mmdetection3d/tree/v1.4.0/projects/BEVFusion) 和 [nuScenes-devkit](https://github.com/nutonomy/nuscenes-devkit)。检测模型与数据的来源归属原作者。
